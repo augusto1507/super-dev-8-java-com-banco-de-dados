@@ -1,0 +1,8 @@
+br\com\proway\protify\dao\GeneroDAO.class
+br\com\proway\protify\modelo\Genero.class
+br\com\proway\protify\Protify.class
+br\com\proway\protify\telas\GenerosJFrame.class
+br\com\proway\protify\telas\GenerosJFrame$3.class
+br\com\proway\protify\conexao\Conexao.class
+br\com\proway\protify\telas\GenerosJFrame$1.class
+br\com\proway\protify\telas\GenerosJFrame$2.class
