@@ -13,7 +13,7 @@ import java.sql.SQLException;
  * @author 096268
  */
 public class Conexao {
-    private static final String URL = "jdbc:postgresql://localhost:5433/Protify";
+    private static final String URL = "jdbc:postgresql://localhost:5432/protify";
     private static final String USUARIO = "postgres";
     private static final String SENHA = "proway";
     
