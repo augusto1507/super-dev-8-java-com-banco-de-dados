@@ -15,7 +15,7 @@ import java.sql.SQLException;
 public class Conexao {
             private static final String URL = "jdbc:postgresql://localhost:5432/f1";
     private static final String USUARIO = "postgres";
-    private static final String SENHA = "proway";
+    private static final String SENHA = "guto150709";
     
     public static Connection abrir() throws SQLException{
         return DriverManager.getConnection(URL,USUARIO,SENHA);
